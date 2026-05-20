@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "ff342e81-9680-46e6-9442-65ae35e0aefb",
+  "path": "finishing-a-development-branch",
+  "path_key": "finishing-a-development-branch",
+  "enabled": true,
+  "tags": [
+    "superpowers"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

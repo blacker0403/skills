@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f62128aa-f664-4d65-a746-e6dfa66a63ea",
+  "path": "webapp-testing",
+  "path_key": "webapp-testing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

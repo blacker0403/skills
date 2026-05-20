@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "b626a79b-e763-44a3-96cf-a30ec2d54062",
+  "path": "systematic-debugging",
+  "path_key": "systematic-debugging",
+  "enabled": true,
+  "tags": [
+    "superpowers"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

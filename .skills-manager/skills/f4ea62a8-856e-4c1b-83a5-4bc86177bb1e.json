@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "f4ea62a8-856e-4c1b-83a5-4bc86177bb1e",
+  "path": "receiving-code-review",
+  "path_key": "receiving-code-review",
+  "enabled": true,
+  "tags": [
+    "superpowers"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

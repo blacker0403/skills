@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "c7f5a7a2-259a-4d4c-9121-b170c48fae70",
+  "path": "writing-skills",
+  "path_key": "writing-skills",
+  "enabled": true,
+  "tags": [
+    "superpowers"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

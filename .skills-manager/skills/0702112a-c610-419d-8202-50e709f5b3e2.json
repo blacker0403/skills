@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "0702112a-c610-419d-8202-50e709f5b3e2",
+  "path": "karpathy-guidelines",
+  "path_key": "karpathy-guidelines",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

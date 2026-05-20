@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "c97f02d0-2e3c-4326-813e-b19504e190b0",
+  "path": "using-git-worktrees",
+  "path_key": "using-git-worktrees",
+  "enabled": true,
+  "tags": [
+    "superpowers"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

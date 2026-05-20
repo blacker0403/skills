@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "404e3a27-4ca3-445c-9d72-8b61a6f6b255",
+  "path": "executing-plans",
+  "path_key": "executing-plans",
+  "enabled": true,
+  "tags": [
+    "superpowers"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

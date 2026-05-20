@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "52e93589-7cd0-449c-92b2-b02187c6ee81",
+  "path": "brainstorming",
+  "path_key": "brainstorming",
+  "enabled": true,
+  "tags": [
+    "superpowers"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

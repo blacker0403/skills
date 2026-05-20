@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "141a95b5-6374-499e-8654-a83162795efa",
+  "path": "verification-before-completion",
+  "path_key": "verification-before-completion",
+  "enabled": true,
+  "tags": [
+    "superpowers"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "bc514dc1-c8c1-4e55-9dd0-c63ba8a69670",
+  "path": "dispatching-parallel-agents",
+  "path_key": "dispatching-parallel-agents",
+  "enabled": true,
+  "tags": [
+    "superpowers"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

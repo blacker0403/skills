@@ -1,0 +1,16 @@
+{
+  "schema_version": 1,
+  "skill_id": "3ae6ec5d-c89d-426b-a05d-7232fe803382",
+  "path": "subagent-driven-development",
+  "path_key": "subagent-driven-development",
+  "enabled": true,
+  "tags": [
+    "superpowers"
+  ],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}
