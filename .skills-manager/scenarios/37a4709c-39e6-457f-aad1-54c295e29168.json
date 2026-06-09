@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "scenario_id": "37a4709c-39e6-457f-aad1-54c295e29168",
+  "name": "nature",
+  "description": "用于科研绘图等工作",
+  "icon": "book-open",
+  "sort_order": 999
+}
